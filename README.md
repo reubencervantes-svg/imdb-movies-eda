@@ -59,12 +59,6 @@ The data shows that the most-voted films and the highest-rated films
 are largely the same movies — suggesting that on IMDB, audience 
 engagement and quality perception are deeply linked, not in tension.
 
-[INSERT SCREENSHOT — ratings distribution chart]
-
-[INSERT SCREENSHOT — genre average ratings bar chart]
-
-[INSERT SCREENSHOT — ratings over time line chart]
-
 ---
 
 ## Conclusions & Business Implications
