@@ -39,13 +39,11 @@ platform building a "critically safe" content library.
 **Documentary outperforms every other genre; Horror underperforms**
 Documentary holds the highest average genre rating while Horror sits 
 at the bottom — indicating that niche, engaged audiences rate more 
-generously than broad mainstream viewers. A streaming platform could 
-use this to justify investing in documentary content for rating 
-credibility while managing expectations on Horror ROI.
+generously than broad mainstream viewers. 
 
 **Christopher Nolan maintains an 8.0+ average across 12 films**
 Very few directors sustain that consistency at scale. This kind of 
-director-level reliability metric could help studios and investors 
+director reliability metric could help studios and investors 
 evaluate greenlight decisions beyond box office projections alone.
 
 **Older films rate disproportionately higher**
